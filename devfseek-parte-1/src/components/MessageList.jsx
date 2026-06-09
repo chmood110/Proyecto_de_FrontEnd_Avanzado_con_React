@@ -12,7 +12,9 @@ function MessageList() {
           </span>
 
           <h2 className="text-5xl font-black leading-tight tracking-tight text-slate-950">
-            
+            Pregunta algo.
+            <br />
+            Tu modelo local responde.
           </h2>
 
           <p className="mt-5 max-w-xl text-lg leading-8 text-slate-600">
@@ -20,7 +22,19 @@ function MessageList() {
             computadora mediante Ollama.
           </p>
 
-         
+          <div className="mt-8 flex flex-wrap gap-3">
+            <span className="rounded-full bg-white/70 px-4 py-2 text-sm font-medium text-slate-700 shadow-sm shadow-slate-300/40">
+              React
+            </span>
+
+            <span className="rounded-full bg-white/70 px-4 py-2 text-sm font-medium text-slate-700 shadow-sm shadow-slate-300/40">
+              Ollama
+            </span>
+
+            <span className="rounded-full bg-white/70 px-4 py-2 text-sm font-medium text-slate-700 shadow-sm shadow-slate-300/40">
+              DeepSeek R1
+            </span>
+          </div>
         </div>
       </div>
     );

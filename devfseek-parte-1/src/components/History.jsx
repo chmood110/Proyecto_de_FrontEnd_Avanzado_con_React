@@ -6,8 +6,10 @@ function History() {
   return (
     <aside className="flex max-h-[360px] flex-col bg-slate-950 px-5 py-7 text-white lg:h-screen lg:max-h-screen">
       <div className="mb-10">
-        <h2 className="text-3xl font-black tracking-tight">DeepSeek R1</h2>
-        <p className="mt-2 text-sm text-slate-500">Memoria de conversación</p>
+        <h2 className="text-3xl font-black tracking-tight">DevfSeek</h2>
+        <p className="mt-2 text-sm text-slate-500">
+          Memoria de conversación
+        </p>
       </div>
 
       <div className="flex-1 overflow-y-auto">

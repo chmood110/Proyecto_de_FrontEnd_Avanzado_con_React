@@ -8,15 +8,18 @@ export async function sendMessageToOllama(messages) {
       model: "deepseek-r1:1.5b",
       messages,
       stream: false,
-      think: false,
     }),
   });
+
+  const data = await response.json();
+
+  console.log("Respuesta de Ollama:", data);
 
   if (!response.ok) {
     throw new Error("No se pudo obtener respuesta de Ollama.");
   }
 
-  const data = await response.json();
+  const content = data?.message?.content || data?.response || "";
 
-  return data.message?.content || "No se recibió respuesta del modelo.";
+  return content.trim() || "No se recibió respuesta del modelo.";
 }
